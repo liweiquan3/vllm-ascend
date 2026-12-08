@@ -1,17 +1,8 @@
-import json
-import os
-
-
 def add(a, b):
-    result = a + b
-    return result
+    return a + b
 
 
-def add_again(a, b):
-    result = a + b
-    return result
-
-
-def append_item(items=[]):
+def append_item(items=None):
+    items = [] if items is None else items
     items.append("x")
     return items
